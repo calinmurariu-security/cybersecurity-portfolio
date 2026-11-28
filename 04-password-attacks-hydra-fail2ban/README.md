@@ -27,10 +27,10 @@ Run brute-force and dictionary attacks against lab services, observe them from t
 
 ## Screenshots
 
-- `01-hydra-ssh-ftp.png` - Hydra attack on SSH and FTP
-- `02-hydra-verbose.png` - verbose mode with per-attempt output (password values blurred)
-- `03-hydra-proxy-config.png` - configuring a Hydra proxy (advanced options)
-- `04-wordpress-lab-setup.png` - local WordPress lab target
+- `16-01-hydra-ssh-ftp.png` - Hydra attack on SSH and FTP
+- `6-02-hydra-verbose.png` - verbose mode with per-attempt output (password values blurred)
+- `7-03-hydra-proxy-config.png` - configuring a Hydra proxy (advanced options)
+- `17-04-wordpress-lab-setup.png` - local WordPress lab target
 
 ---
 
