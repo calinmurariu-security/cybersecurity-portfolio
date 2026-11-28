@@ -24,9 +24,9 @@ Learn host discovery and port scanning on my own network: find live interfaces, 
 
 ## Screenshots
 
-- `01-interface-routing.png` - interface and routing check before scanning
-- `02-basic-port-scan.png` - basic scan of the router
-- `03-service-version-scan.png` - service and version detection
+- `1-01-interface-routing.png` - interface and routing check before scanning
+- `1-02-basic-port-scan.png` - basic scan of the router
+- `6-03-service-version-scan.png` - service and version detection
 
 ---
 
