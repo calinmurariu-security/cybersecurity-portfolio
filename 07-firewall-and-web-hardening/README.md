@@ -28,12 +28,12 @@ Configure firewalls at three layers (network, host, application) and check the r
 
 ## Screenshots
 
-- `01-opnsense-rules.png` - OPNsense WAN rule configuration (Block IPv6 to mail ports)
-- `02-windows-icmp-rule-wizard.png` - Windows inbound rule wizard: selecting ICMPv4 Echo Request
-- `03-windows-firewall.png` - the two ping-block rules active in Windows inbound rules
-- `04-advanced-protection.png` - Windows Security posture
-- `05-pentest-scan-summary.png` - external scan result (Low risk, limited Light scan)
-- `07-wordfence-blocking.png` - Wordfence automatic IP blocking
+- `1-01-opnsense-rules.png` - OPNsense WAN rule configuration (Block IPv6 to mail ports)
+- `2-02-windows-icmp-rule-wizard.png` - Windows inbound rule wizard: selecting ICMPv4 Echo Request
+- `27-03-windows-firewall.png` - the two ping-block rules active in Windows inbound rules
+- `3-04-advanced-protection.png` - Windows Security posture
+- `4-05-pentest-scan-summary.png` - external scan result (Low risk, limited Light scan)
+- `5-07-wordfence-blocking.png` - Wordfence automatic IP blocking
 
 ---
 
