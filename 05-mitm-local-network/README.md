@@ -28,10 +28,10 @@ Intercept traffic between machines on my own LAN to understand what an attacker 
 
 ## Screenshots
 
-- `01-bettercap-arp-spoof.png` - sniffer view showing intercepted SNI and mDNS traffic
-- `02-https-sni-capture.png` - HTTPS metadata visible despite encryption
-- `03-mdns-zeroconf-discovery.png` - passive device discovery via mDNS
-- `04-network-interfaces.png` - attacker VM network configuration
+- `18-01-bettercap-arp-spoof.png` - sniffer view showing intercepted SNI and mDNS traffic
+- `21-02-https-sni-capture.png` - HTTPS metadata visible despite encryption
+- `1-03-mdns-zeroconf-discovery.png` - passive device discovery via mDNS
+- `2-04-network-interfaces.png` - attacker VM network configuration
 
 ---
 
