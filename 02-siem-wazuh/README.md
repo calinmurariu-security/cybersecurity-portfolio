@@ -26,10 +26,10 @@ Work with a real SIEM: read centralized logs, investigate brute-force alerts, an
 
 ## Screenshots
 
-- `01-wazuh-dashboard.png` - events dashboard with SSH alert timeline
-- `02-wazuh-vulnerability-detection.png` - vulnerability detection overview
-- `03-wazuh-agent-events.png` - per-agent event list with rule details
-- `04-wazuh-vulnerabilities.png` - CVE list with severity and status
+- `7-01-wazuh-dashboard.png` - events dashboard with SSH alert timeline
+- `8-02-wazuh-vulnerability-detection.png` - vulnerability detection overview
+- `5-03-wazuh-agent-events.png` - per-agent event list with rule details
+- `1-04-wazuh-vulnerabilities.png` - CVE list with severity and status
 
 ---
 
