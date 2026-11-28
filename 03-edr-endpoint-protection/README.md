@@ -23,8 +23,8 @@ Configure and observe an enterprise endpoint protection platform: policies, dete
 
 ## Screenshots
 
-- `01-edr-policy.png` - GravityZone dashboard and policy view
-- `02-edr-detection.png` - application control detection events
+- `2-01-edr-policy.png` - GravityZone dashboard and policy view
+- `3-02-edr-detection.png` - application control detection events
 
 ---
 
