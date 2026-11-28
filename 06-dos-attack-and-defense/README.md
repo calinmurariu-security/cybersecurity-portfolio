@@ -28,7 +28,7 @@ Run denial-of-service attacks at both the network/transport layer (L4) and the a
 
 ## Screenshots
 
-- `01-goldeneye-setup.png` - setting up GoldenEye on the attacker VM
+- `1-01-goldeneye-setup.png` - setting up GoldenEye on the attacker VM
 
 ---
 
